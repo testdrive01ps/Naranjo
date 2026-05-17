@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naranjo Algorithm</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="topbar">
+ADR Tools Thailand
+</div>
+
+<div class="container">
+
+<div class="hero">
+<h1>Naranjo Algorithm</h1>
+<p>แบบประเมินความน่าจะเป็นของ ADR</p>
+</div>
+
+<div class="score-floating">
+<div class="score-label">คะแนนรวม</div>
+<div class="score-number" id="totalScore">0</div>
+<div class="score-result" id="resultText">
+Doubtful ADR
+</div>
+</div>
+
+<div id="questionsContainer"></div>
+
+<div class="result-card">
+
+<div class="result-left">
+
+<div id="line1">≥ 9 : Definite (ใช่แน่)</div>
+
+<div id="line2">5 - 8 : Probable (น่าจะใช่)</div>
+
+<div id="line3">1 - 4 : Possible (อาจจะใช่)</div>
+
+<div id="line4">≤ 0 : Doubtful (น่าสงสัย)</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
